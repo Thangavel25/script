@@ -1,0 +1,30 @@
+{
+ "vegetables": [
+  {
+   "id": 1,
+   "name": "carrot",
+   "available": 40,
+   "price": 50
+  }
+ ],
+ "fruits": [
+  {
+   "id": 1,
+   "name": "orange",
+   "price": 100,
+   "weight": "1kg"
+  },
+  {
+   "id": 2,
+   "name": "Mango",
+   "price": 100,
+   "weight": "1kg"
+  },
+  {
+   "id": 3,
+   "name": "Mango",
+   "price": 100,
+   "weight": "1kg"
+  }
+ ]
+}
