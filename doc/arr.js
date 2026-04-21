@@ -709,7 +709,7 @@
 // };
 
 // let user = new person("yogesh");
-// user.sayhi();
+// user.sayhi();.
 
 
 

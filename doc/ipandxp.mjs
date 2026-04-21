@@ -15,4 +15,4 @@
 // }
 
 // export default add;
-// export {sub,multiply,divide}
+// export {sub,multiply,divide}.

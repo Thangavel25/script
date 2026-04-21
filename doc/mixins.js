@@ -40,7 +40,7 @@
 
 // Object.assign(User.prototype, sayhimixi);
 
-// let u = new User("yogesh");
+// let u = new User("yogesh");.
 
 
 
